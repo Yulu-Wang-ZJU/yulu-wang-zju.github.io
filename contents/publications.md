@@ -1,6 +1,16 @@
 <article class="paper">
   <div class="paper-venue">arXiv 2026<span>Preprint</span></div>
   <div>
+    <h3>BioCL-MP: Biological Correspondence Learning for Missing-Modality Prediction in Wild Ginseng Assessment</h3>
+    <p class="authors">Taolue Liu, <strong>Yulu Wang</strong>, Tingting Yao, Xuesong Liu</p>
+    <p class="paper-summary">BioCL-MP uses predictions between color images and point clouds to guide fusion for morphology scoring and water-treatment classification. At assessment, the trained model can use images and specimen records alone.</p>
+    <p class="paper-links"><a href="https://arxiv.org/abs/2612.07707">arXiv ↗</a><a href="https://github.com/Yulu-Wang-ZJU/BioCL-MP-Core">Code ↗</a></p>
+  </div>
+</article>
+
+<article class="paper">
+  <div class="paper-venue">arXiv 2026<span>Preprint</span></div>
+  <div>
     <h3>BioCL-POS: Biological Completer-aware Learning with Predictive Observation Selection - A Wild Ginseng Study</h3>
     <p class="authors"><strong>Yulu Wang</strong>, Tingting Yao, Taolue Liu</p>
     <p class="paper-summary">BioCL-POS selects observed point subsets to improve missing-region recovery with a frozen point cloud completer, evaluated on ginseng and tree data.</p>
