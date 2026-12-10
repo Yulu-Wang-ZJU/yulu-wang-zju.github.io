@@ -9,7 +9,7 @@
 </article>
 
 <article class="project">
-  <div class="project-heading"><h3>AIM-Fuse</h3><span class="project-status">Manuscript development</span></div>
-  <p class="project-meta">Cross-device calibration for micro-volume ultrasound thromboelastography · First author</p>
-  <p class="paper-summary">Mapping ultrasound TEG to conventional TEG curves and parameters. Current validation uses paired samples from two centers, with additional data from a third center at another hospital being collected to extend multi-center validation.</p>
+  <div class="project-heading"><h3>A framework for selective clot-strength reporting from ultrasonic guided-wave coagulation measurements</h3><span class="project-status">Manuscript development</span></div>
+  <p class="project-meta">U-TEG to TEG translation and selective reporting · First author</p>
+  <p class="paper-summary">We translate ultrasound-based thromboelastography (U-TEG) measurements into established TEG readouts and decide whether to report a predicted clot-strength state or continue observation. We evaluated 478 blood samples from three centres across nine source-to-target configurations, assessing prediction accuracy, report availability and abnormal-to-normal errors. Using U-TEG as a case study, we connect emerging sensors with established clinical readouts and selective reporting.</p>
 </article>
