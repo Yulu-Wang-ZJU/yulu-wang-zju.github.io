@@ -1,4 +1,12 @@
 <article class="paper">
+  <div class="paper-venue">ICLR 2027<span>Accepted</span></div>
+  <div>
+    <h3>TrajUQ: Predicting LLM Reasoning Failure under Limited Observation Budgets</h3>
+    <p class="paper-links"><a href="https://openreview.net/forum?id=jxNxRJIv0L">OpenReview ↗</a></p>
+  </div>
+</article>
+
+<article class="paper">
   <div class="paper-venue">arXiv 2026<span>Preprint</span></div>
   <div>
     <h3>BioCL-MP: Biological Correspondence Learning for Missing-Modality Prediction in Wild Ginseng Assessment</h3>
