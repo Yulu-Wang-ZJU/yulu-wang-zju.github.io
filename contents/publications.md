@@ -2,6 +2,7 @@
   <div class="paper-venue">ICLR 2027<span>Accepted</span></div>
   <div>
     <h3>TrajUQ: Predicting LLM Reasoning Failure under Limited Observation Budgets</h3>
+    <p class="paper-summary">TrajUQ combines the mean and distribution of short-continuation scores to predict LLM reasoning failures under limited observation budgets and guide offline answer selection.</p>
     <p class="paper-links"><a href="https://openreview.net/forum?id=jxNxRJIv0L">OpenReview ↗</a></p>
   </div>
 </article>
